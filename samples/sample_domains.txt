@@ -1,0 +1,5 @@
+# One domain per line. Lines starting with # are ignored.
+# Replace these with domains you own, then run:
+#   python3 typosquat_domain_checker.py --file samples/sample_domains.txt
+example.com
+example.net
